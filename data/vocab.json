@@ -1,0 +1,47 @@
+[
+  {
+    "word": "Melancholy",
+    "group": "Emotions",
+    "ipa": "/ˈmel.əŋ.kɑː.li/",
+    "rank": 450,
+    "bangla_phon": { "slow": "মেল · আং · কা · লি", "mid": "মেল-আং-কা-লি", "fast": "মেলআংকালি" },
+    "meanings": ["গভীর দুঃখ বা বিষণ্নতা", "deep pensive sadness"],
+    "sentences": ["She felt melancholy after the rain.", "The song was melancholy.", "It was a melancholy day.", "He has a melancholy look.", "Melancholy filled the room.", "The poem was melancholy.", "A melancholy silence fell.", "Autumn is a melancholy season.", "She spoke in a melancholy tone.", "The movie was melancholy."]
+  },
+  {
+    "word": "Resilient",
+    "group": "Traits",
+    "ipa": "/rɪˈzɪl.jənt/",
+    "rank": 620,
+    "bangla_phon": { "slow": "রি · জিল · য়্যান্ট", "mid": "রি-জিল-য়্যান্ট", "fast": "রিজিল্য়্যান্ট" },
+    "meanings": ["সহনশীল বা ধৈর্যশীল", "able to recover quickly from difficulties"],
+    "sentences": ["She is very resilient.", "The economy is resilient.", "He has a resilient spirit.", "Kids are resilient.", "Be resilient in failure.", "A resilient community.", "Plants are resilient.", "Stay resilient.", "She remained resilient.", "He is a resilient leader."]
+  },
+  {
+    "word": "Despair",
+    "group": "Emotions",
+    "ipa": "/dɪˈsper/",
+    "rank": 380,
+    "bangla_phon": { "slow": "দি · স্পে · র", "mid": "দি-স্পে-র", "fast": "দিস্পের" },
+    "meanings": ["গভীর হতাশা", "complete loss or absence of hope"],
+    "sentences": ["Don't give in to despair.", "He was in despair.", "A cry of despair.", "Despair filled his heart.", "Never despair.", "The news brought despair.", "She felt deep despair.", "Out of despair comes hope.", "Despair is a dark place.", "He overcame his despair."]
+  },
+  {
+    "word": "Euphoric",
+    "group": "Emotions",
+    "ipa": "/juːˈfɔːr.ɪk/",
+    "rank": 810,
+    "bangla_phon": { "slow": "ইউ · ফোর · রিক", "mid": "ইউ-ফোর-রিক", "fast": "ইউফোর্রিক" },
+    "meanings": ["অত্যন্ত আনন্দিত", "intensely happy and excited"],
+    "sentences": ["He was euphoric after winning.", "The crowd felt euphoric.", "A euphoric moment.", "She gave a euphoric laugh.", "They were in a euphoric mood.", "The success made him euphoric.", "It was a euphoric day.", "Euphoric feelings last.", "He felt euphoric and light.", "The music was euphoric."]
+  },
+  {
+    "word": "Serene",
+    "group": "Emotions",
+    "ipa": "/səˈriːn/",
+    "rank": 790,
+    "bangla_phon": { "slow": "সা · রিন", "mid": "সা-রিন", "fast": "সারিন" },
+    "meanings": ["শান্ত বা প্রশান্ত", "calm, peaceful, and untroubled"],
+    "sentences": ["The lake looked serene.", "She has a serene smile.", "The mountain air was serene.", "He led a serene life.", "A serene landscape.", "Her face was calm and serene.", "It was a serene morning.", "He kept a serene expression.", "The temple was serene.", "The music was slow and serene."]
+  }
+]
